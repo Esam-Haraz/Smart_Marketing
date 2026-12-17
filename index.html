@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التسويق الذكي لفوده ماركت</title>
+<link rel="icon" href="basket.png">
+<link rel="stylesheet" href="style.css">
+<body>
+<a href="#stage" class="skip">تخطّي إلى العرض</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="cart" viewBox="0 0 32 32"><path d="M3 13h26l-3 13q-.4 2-3 2H9q-2.6 0-3-2zM10 13l4-9m8 9-4-9M12 18l1 5m7-5-1 5"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol>
+<symbol id="shine" viewBox="0 0 60 60"><path d="M30 0Q32 27 60 30Q33 32 30 60Q27 32 0 30Q27 27 30 0" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>
+<header>
+<div class="brand"><svg><use href="#cart"/></svg>فوده ماركت</div>
+<nav><button id="indexBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M4 5h11M4 12h11M4 19h11M20 5h.1M20 12h.1M20 19h.1"/></svg>فهرس العرض</button>
+<button id="full" aria-label="ملء الشاشة" title="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button></nav>
+</header>
+<main id="stage" tabindex="-1">
+<section data-name="البداية">
+<div>
+<div class="label">مقترح لتطوير التسويق</div>
+<h1>التسويق الذكي<br><em>لفوده ماركت<svg viewBox="0 0 400 24" preserveAspectRatio="none"><path fill="#ffc039" stroke="none" d="M2 19 Q130 -9 386 8Q412 12 384 16Q186 9 4 24Z"/></svg></em></h1>
+<p>نجمع احتياجات البيت في سلة واحدة، ونقترحها على العميل في الوقت اللي محتاجها فيه.</p>
+<button class="primary" data-next>ابدأ العرض <svg><use href="#left"/></svg></button>
+</div>
+<div class="hero" aria-hidden="true">
+<img width="1" height="1" src="basket.png" alt="">
+<svg class="spark"><use href="#shine"/></svg><svg class="spark small"><use href="#shine"/></svg>
+<svg class="marks" viewBox="0 0 80 80"><path d="M14 42l6-31m14 39 26-28M46 67l26-7"/></svg>
+<svg class="curve" viewBox="0 0 152 100"><path d="M147 5C148 69 85 88 81 58C77 32 138 58 72 82Q44 92 8 68M34 64 6 67 21 93"/></svg>
+</div></section>
+
+<section hidden data-name="سلة على قدّ الاحتياج">
+<div><div class="label">من الفكرة للطلب</div><h2>هنطبخ إيه <em>النهارده؟</em></h2>
+<p>بدل ما العميل يدوّر على كل صنف لوحده، نقترح عليه وجبة بمكوناتها. يشيل اللي عنده في البيت ويضيف الباقي للسلة بضغطة.</p>
+<p class="note">قيمة الباقة في الوقت اللي بتوفّره. السعر هو مجموع الأصناف المختارة في التطبيق.</p></div>
+<div class="panel" id="meal"><strong>مكرونة بالصلصة</strong><small>جرّب تشيل صنف عندك في البيت</small>
+<label><input type="checkbox" checked> مكرونة</label><label><input type="checkbox" checked> صلصة طماطم</label><label><input type="checkbox" checked> ثوم</label><label><input type="checkbox" checked> زيت</label>
+<output aria-live="polite"></output></div></section>
+
+<section hidden data-name="التوقيت المناسب">
+<div><div class="label">مثال على حملة طقس</div><h2>بكرة فيه مطر؟<br><em>نجهّز من بالليل.</em></h2>
+<p>الصبح نراجع التوقعات والأسعار والتوافر وقدرة الفرع على التوصيل. لو لسه فيه وقت قبل المطر، ننشر الفكرة.</p>
+<button id="replay"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>إعادة المشهد</button></div>
+<div class="weather">
+<svg viewBox="0 0 440 256" role="img" aria-label="توقع المطر ثم تجميع مكونات العدس في سلة">
+<g class="cloud"><path fill="#fff" d="M139 90a28 28 0 1 1 11-54a51 51 0 0 1 96 1a30 30 0 0 1 24 53Z" transform="translate(16 6)"/>
+<path d="M170 108l-8 16m40-16-8 16m44-16-8 16m44-16-8 16" stroke="#4486af" stroke-width="6" class="drops"/></g>
+<g class="food"><rect x="135" y="136" width="60" height="76" fill="#f9b340" rx="8"/><text x="165" y="168" text-anchor="middle" fill="#142f27" font-weight="bold">عدس</text></g>
+<g class="food onion"><path fill="#c77247" d="M222 127C221 148 185 152 198 180S263 188 244 153Z"/></g>
+<g class="food tomato"><circle cx="273" cy="170" r="29" fill="#e84929"/><path fill="#00734c" d="M254 140l16 2 7-12 1 11 17-2-21 12Z"/></g>
+<path d="M100 175H340L319 240Q316 252 300 252H140Q124 252 121 240Z" fill="#00734c"/><path d="M100 178H340M165 202v26m36-26v26m38-26v26m36-26v26" stroke="#ffc039" stroke-width="12"/>
+</svg>
+<div class="post"><b>منشور مقترح</b>شكلها شتوة! إيه رأيكم في طبق عدس سخن؟ جمعنالكم العدس والبصل والطماطم في سلة واحدة.</div></div></section>
+
+<section hidden data-name="اختيار الحملة">
+<div><div class="label">إمتى ننشر؟</div><h2>كل منشور له <em>سبب.</em></h2><p>نختار فكرة تفيد العميل وتكسب الفرع. لو مفيش حاجة مناسبة، نسيب الصفحة ترتاح.</p><p class="note">نراجع هامش الربح وتكلفة التوصيل قبل ما نعتمد أي باقة.</p></div>
+<div class="rows">
+<div><b>المناسبة</b>مقاضي رمضان أو حلويات العيد قبل الزحمة.</div>
+<div><b>عادات الشراء</b>نجرب سلة أسبوعية ومقاضي شهرية حسب حركة البيع.</div>
+<div><b>المنطقة</b>نراعي مواعيد الشغل والمواسم في دمياط ومسافة التوصيل.</div>
+<div><b>المتاح في الفرع</b>نرشّح أصناف متوفرة ونراجع الكمية لو عليها طلب كبير.</div></div></section>
+
+<section hidden data-name="تحدّي الفروع">
+<div><div class="label">على صفحات فيسبوك</div><h2>تلات فروع،<br><em>وتحدّي واحد.</em></h2>
+<p>مين يظبّط أحلى فطار جمعة؟ كل فرع يرد بفكرة، والجمهور يصوّت. المنافسة في خفة الدم والاختيارات، والاسم اللي بيكسب هو فوده.</p><p class="note">مثال لحوار بين الصفحات مساء الخميس استعدادًا للجمعة.</p></div>
+<div class="chat"><div><b>الشعراء</b>فول وطعمية وعيش سخن. مين هيكمّل السفرة؟</div><div><b>كوبري الشهابية</b>طب والجبنة بالطماطم؟ دي أساسية في سلة الشهابية!</div><div><b>شارع نافع</b>سايبين الشاي بالنعناع لمين؟ فطارنا كامل لحد آخر رشفة.</div></div></section>
+
+<section hidden data-name="مساعد التسوّق">
+<div><div class="label">خطوة مستقبلية في التطبيق</div><h2>كل بيت له <em>طلباته.</em></h2><p>لو العميل اختار يفعّل المساعد، يقدر يجهّز طلبه بطريقته. جرّب تختار من الأمثلة.</p></div>
+<div class="panel" id="ideas"><div class="choices">
+<button>مقاضي الشهر</button><button>تذكير</button><button>صنف ناقص</button><button>ميزانية</button><button>وصفة</button></div>
+<div aria-live="polite"><strong id="question"></strong><p id="reply"></p></div></div></section>
+
+<section hidden data-name="التجربة والتفاصيل التقنية">
+<div><div class="label">اقتراح البداية</div><h2>نجرّب في <em>فرع واحد.</em></h2>
+<p>نختار وجبة، نراجع مكوناتها في التطبيق، وننشرها بعد موافقة الإدارة. نقارن النتيجة بأيام مشابهة قبل ما نوسّع التجربة.</p>
+<p class="note">هنقيس عدد الطلبات المكتملة، ومتوسط قيمة الطلب، والربح بعد تكلفة الحملة والتوصيل.</p>
+<button class="primary" id="restart">الرجوع للبداية <svg class="flip"><use href="#left"/></svg></button></div>
+<div class="technical"><details><summary>التفاصيل التقنية</summary>
+<details><summary>الربط مع التطبيق</summary>نبدأ بواجهة قراءة للمنتجات تعيد معرّف الصنف والصورة والاسم والسعر والتوافر، ومعرّف الفرع لو متاح. نستقبل التغييرات فورًا أو نزامن دوريًا. قبل النشر نعيد جلب البيانات ونوقف الحملة لو فشلت المراجعة أو تغيّر السعر لحين تحديث التصميم والموافقة.</details>
+<details><summary>مطابقة الأسعار والمخزون</summary>التطبيق هو مرجع السعر والتوافر. نقارن بتقارير المدينة عند إتاحتها، من غير تعديل تلقائي. نطابق بالباركود لو موجود في النظامين، وإلا نربط المعرّفات يدويًا بعد مراجعة الاسم والوزن والعبوة. نستبعد غير المتاح، ونطلب تأكيد الفرع لو البيانات قديمة أو الكمية غير مؤكدة.</details>
+<details><summary>اختيار الباقة وصناعة المحتوى</summary>نرتّب الأفكار حسب الطقس والمناسبات والطلب المحلي ووقت التجهيز. نحسب هامش المساهمة من سعر البيع والتكلفة والمصاريف المتغيرة. لو التكلفة ناقصة نرجع للإدارة. الذكاء الاصطناعي يقترح النص، والقالب يضع صور المنتجات والأسعار من التطبيق. نحدّد فاصلًا بين المنشورات وننسّق ردود الفروع قبل اعتمادها.</details>
+<details><summary>من المنشور للطلب</summary>رابط لكل حملة يفتح سلة قابلة للتعديل بعد تطوير الربط داخل التطبيق. نعيد حساب السعر عند الشراء ونربط معرّف الحملة بالطلب المكتمل. نفصل الطلبات المنسوبة للرابط عن الزيادة الفعلية، ونراقب إجمالي الفروع لرصد انتقال المبيعات بينها.</details>
+<details><summary>الخصوصية والصلاحيات</summary>التخصيص اختياري ويمكن إيقافه. نستخدم أقل قدر من البيانات ونفصل صلاحيات القراءة والنشر. مفاتيح الربط وبيانات العملاء تفضل على خادم خاص. موقع العرض ده مستقل ومش متصل بأي بيانات تشغيلية.</details>
+</details></div></section>
+</main>
+<footer><div id="count" aria-live="polite"></div><div id="dots" aria-hidden="true"></div><nav><button id="prev" aria-label="السابق"><svg class="flip"><use href="#left"/></svg></button><button id="next" aria-label="التالي" data-next><svg><use href="#left"/></svg></button></nav></footer>
+<dialog aria-labelledby="toc"><div><strong id="toc">فهرس العرض</strong><button id="closeBtn" aria-label="إغلاق">×</button></div></dialog>
+<script src="deck.js"></script>
+</body></html>
